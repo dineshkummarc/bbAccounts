@@ -78,4 +78,4 @@ English (en, en_us), Dutch (nl), German (de), French (fr), Spanish (es). Transla
 [![License](https://img.shields.io/github/license/avatharbe/bbAccounts)](https://github.com/avatharbe/bbAccounts/blob/main/license.txt)
 [GNU General Public License v2](http://opensource.org/licenses/GPL-2.0)
 
-Maintained by Andy Vandenberghe (Sajaki).
+* Maintained by Andy Vandenberghe (Sajaki).
